@@ -1,0 +1,19 @@
+Gaibandha Map Data boundary data
+
+The boundary data in data/gaibandha-district.geojson and
+data/gaibandha-upazilas.geojson is derived from Bangladesh Bureau of
+Statistics (BBS) / OCHA ROAP administrative boundary data distributed
+through geoBoundaries.
+
+That data is licensed under the Creative Commons Attribution 3.0
+Intergovernmental Organisations licence (CC BY 3.0 IGO):
+https://creativecommons.org/licenses/by/3.0/igo/
+
+You may share and adapt the data, including commercially, provided you
+give appropriate credit, link to the licence, and indicate if changes
+were made. Suggested credit:
+
+Gaibandha boundaries: Bangladesh Bureau of Statistics / OCHA ROAP via
+geoBoundaries, CC BY 3.0 IGO.
+
+No warranty is provided. This data is not an official survey product.
